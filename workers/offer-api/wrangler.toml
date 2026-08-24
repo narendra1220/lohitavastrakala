@@ -1,0 +1,13 @@
+name = "lohita-offer-api"
+main = "src/index.ts"
+compatibility_date = "2026-08-01"
+
+# Free plan: Workers + KV. Bind a KV namespace named OFFER_KV in the dashboard
+# or: npx wrangler kv namespace create OFFER_KV
+[[kv_namespaces]]
+binding = "OFFER_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+# Optional: set CORS_ORIGIN to your Pages / custom domain
+CORS_ORIGIN = "*"

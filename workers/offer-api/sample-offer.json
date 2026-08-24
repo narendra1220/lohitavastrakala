@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "id": "2026-09-flat-30",
+  "percentOff": 30,
+  "eyebrow": "September offer",
+  "title": "Flat",
+  "body": "Ask on WhatsApp — a person answers.",
+  "ctaLabel": "Ask on WhatsApp",
+  "delayMs": 900
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lohita-offer-api",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "put-offer": "wrangler kv key put --binding=OFFER_KV offer --path=./sample-offer.json"
+  },
+  "devDependencies": {
+    "wrangler": "^4.28.0"
+  }
+}
